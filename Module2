@@ -1,0 +1,25 @@
+import student
+
+sid = int(input("Enter Student ID: "))
+name = input("Enter Student Name: ")
+age = int(input("Enter Age: "))
+city = input("Enter City: ")
+
+print(student.sDetails(sid,name,age,city))
+
+t = int(input("Enter Tamil Mark: "))
+e = int(input("Enter English Mark: "))
+m = int(input("Enter Maths Mark: "))
+s = int(input("Enter Science Mark: "))
+ss = int(input("Enter Social Science Mark: "))
+
+marks,total,avg = student.sMark(t,e,m,s,ss)
+
+print("\nStudent Mark Details")
+print(student.student[sid])
+
+print("\nSubject Marks: ")
+print(marks)
+
+print("Total Marks: ",total)
+print("Average Marks: ",avg)
