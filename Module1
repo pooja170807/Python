@@ -1,0 +1,22 @@
+student = {}
+def sDetails(sid,name,age,city):
+    student[sid]={
+        "Student ID ":sid,
+        "Name ":name,
+        "Age ":age,
+        "City ":city
+        }
+    return "\n"
+def sMark(t,e,m,s,ss):
+    marks = {
+   
+    " TAMIL " : t,
+    " ENGLISH ":e,
+    " MATHS ":m,
+    " SCIENCE ":s,
+    " SOCIAL SCIENCE ":ss
+    }
+    
+    total = t+e+m+s+ss
+    avg = total/5
+    return marks,total,avg
