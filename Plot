@@ -1,0 +1,26 @@
+import matplotlib.pyplot as plt
+import seaborn as sns
+import numpy as np
+
+data = [12,15,10,17,23,7,35,15,26,35,28,18,63]
+
+plt.figure(figsize=(10,4))
+plt.plot(data,marker = 'o',linestyle= '-',color='pink')
+plt.title('Line Plot of Data')
+plt.xlabel('Index')
+plt.ylabel('Value')
+plt.grid(True)
+plt.show()
+
+plt.figure(figsize=(6,4))
+sns.boxplot(data=data,color='lightblue')
+plt.title('Box Plot of Data')
+plt.show()
+
+
+plt.figure(figsize=(8,4))
+plt.hist(data,bins=5,color='lightpink',edgecolor='black')
+plt.title('Histogram of Data')
+plt.xlabel('Value Range')
+plt.ylabel('Frequence')
+plt.show()
